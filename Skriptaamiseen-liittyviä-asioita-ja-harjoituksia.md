@@ -28,8 +28,8 @@ $Toiminto = New-ScheduledTaskAction -Execute $PSPath -Argument -`"-NonInteractiv
 $Aloitus = New-ScheduledTaskTrigger -weekly -Daysofweek Tuesday -At "11:45"]
 
 # Luodaan uusi työ (Task) ajastimen työjonoon
-$Tyo = New-ScheduledTask -Action $Toiminto -Trigger $Aloitus -Settings(New-ScheduledTaskSettingsSet)
+$Työ = New-ScheduledTask -Action $Toiminto -Trigger $Aloitus -Settings(New-ScheduledTaskSettingsSet)
 
-# Tyo vaatii rekisteröinnin työjonoon
-$Tyo | Register-ScheduledTask -TaskName "GroupDocumentation" -User "dokumentointi" -Password "Q2werty7"
+# Työ on lopuksi rekisteröitävä työjonoon
+$Työ | Register-ScheduledTask -TaskName "GroupDocumentation" -User "dokumentointi" -Password "Q2werty7"
 ``
