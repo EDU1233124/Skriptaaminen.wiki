@@ -15,7 +15,7 @@ $UserData | New-ADUser -AccountPassword $Password -Enabled 1
 ## Shedulerin luominen 
 
 # ajastettu ryhmie nja käyttäjien dokumentointi CVS-tiedostoon
-``
+
 # Polku ajastetusti ajettavaan skriptiin
 $skripti = "C:\Users\Administrator\Documents\DocumentGroupsAndUsers.ps1"
 Polku PowerShell-tulkiin
@@ -32,4 +32,3 @@ $Työ = New-ScheduledTask -Action $Toiminto -Trigger $Aloitus -Settings(New-Sche
 
 # Työ on lopuksi rekisteröitävä työjonoon
 $Työ | Register-ScheduledTask -TaskName "GroupDocumentation" -User "dokumentointi" -Password "Q2werty7"
-``
